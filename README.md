@@ -1,30 +1,22 @@
 # CentralizedDatabase
 
-Background plugin for MediaPortal 1.39 that synchronizes watched state and media across databases and folders.
+Background plugin for MediaPortal 1.39 that synchronizes watched state, resume data and media files across databases/folders of multiple HTPCs.
 
-Ported to **MediaPortal 1.39** and built for **x86 and x64**. The plugin assembly is
-AnyCPU, so the same DLL runs in both clients.
+## Package
 
-## Installation
-
-Ready-made package: `dist/CentralizedDatabase-0.6.0.999.mpe1` - install it from MediaPortal Configuration via
-*Extensions -> File -> Install package*.
-
-## Building
-
-Requirements: Visual Studio Build Tools (MSBuild) and a MediaPortal 1.39
-installation (`C:\Program Files\Team MediaPortal\MediaPortal` for the 64-bit
-client, the x86 installation path for the 32-bit client).
-
-```
-msbuild CentralizedDatabase.csproj /t:Rebuild /p:Configuration=Release /p:Platform=AnyCPU ^
-  /p:MediaPortalInstallPath="C:\Program Files\Team MediaPortal\MediaPortal\"
-```
+`dist/CentralizedDatabase-0.6.0.999.mpe1` (45,630 bytes, 3 files) installs `CentralizedDatabase.dll` to `Plugins\Windows` and `de.xml`/`en-US.xml` to `Language\CentralizedDatabase`.
 
 ## Status
 
-* builds against MediaPortal 1.39 (Release) with 0 errors
-* loads in both the x86 and the x64 MediaPortal 1.39 test client
-* package validated structurally and installed headless via MpeCore
+- AnyCPU build against MediaPortal 1.39: 0 errors; `CompatibleVersion("1.39.0.0")`; version 0.6.0.999.
+- Preflight and x64 client smoke PASS; clean manifest with `InstallFiles` sections.
+- Live x64 `SyncFolder` test (copy-at-startup) copied `sync_test.txt` (30 bytes) to the destination and started the worker thread; fresh install without configured sync objects starts cleanly without a worker.
+- Not tested: MovingPictures/TVSeries/video database file sync and the playback watched-event flow; the WinForms setup dialog was not visually exercised.
 
-Origin and licence: see `NOTICE.md`.
+## Building
+
+Open `CentralizedDatabase.csproj` with .NET Framework 4.7.2 and MediaPortal 1.39 references.
+
+## Licence
+
+GNU GPL v2 or later; see source headers. Origin: MediaPortal plugins SVN `mp-plugins/trunk/plugins/CentralizedDatabase`.
