@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+	<!--C-->
+	<string name="Cancel">Abbrechen</string>
+	<string name="CopyAtStartup">Kopiere Verzeichnis/Datenbank beim starten (Dies überschreibt ihre Lokalen Daten!)</string>
+	<string name="Configuration">Konfiguration</string>
+	<string name="ConfigurationHint1">Fügen SIe Objekte hinzu die Syncronisiert werden sollen:</string>
+	
+	<!--D-->
+	<string name="DataBaseFile">Datenbank Datei</string>
+	
+	<!--E-->
+	<string name="Enabled">Aktiviert</string>
+	
+	<!--I-->
+	<string name="InvalidSelection">Ungültige Auswahl</string>
+	
+	<!--N-->
+	<string name="NoSQLiteFile">Ausgewählte Datei is keine gültige SQLite Datenbank Datei. Bitte wählen Sie eine gültige SQLite Datenbank Datei aus.</string>
+	
+	<!--S-->
+	<string name="Save">Speichern</string>
+	<string name="SyncType">Sync Typ</string>
+	<string name="SourceFolderDatabase">Datenbank / Quell-Verzeichnis</string>
+	<string name="SourceFolder">Quell-Verzeichnis</string>
+	<string name="DestinationFolder">Ziel-Verzeichnis</string>
+</resources>

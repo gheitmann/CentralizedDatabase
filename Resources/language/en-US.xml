@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+	<!--C-->
+	<string name="Cancel">Cancel</string>
+	<string name="CopyAtStartup">Copy Folder/DB at startup to local client (this overwrites your local data!)</string>
+	<string name="Configuration">Configuration</string>
+	<string name="ConfigurationHint1">Add objects which you want to synchronize:</string>
+	
+	<!--D-->
+	<string name="DataBaseFile">Database File</string>
+	
+	<!--E-->
+	<string name="Enabled">Enabled</string>
+	
+	<!--I-->
+	<string name="InvalidSelection">Invalid selection</string>
+	
+	<!--N-->
+	<string name="NoSQLiteFile">Selected file is not a valid SQLite database. Please choose a valid SQLite database file.</string>
+	
+	<!--S-->
+	<string name="Save">Save</string>
+	<string name="SyncType">Sync Type</string>
+	<string name="SourceFolderDatabase">Database / Source Folder</string>
+	<string name="SourceFolder">Source Folder</string>
+	<string name="DestinationFolder">Destination Folder</string>
+</resources>
