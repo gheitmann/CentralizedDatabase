@@ -1,5 +1,13 @@
 # CentralizedDatabase
 
+## Original project
+
+- Original repository: https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CentralizedDatabase/
+- Original author(s): antihero05, pOpY
+- Licence: No licence file was found in the original repository; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Background plugin for MediaPortal 1.39 that synchronizes watched state, resume data and media files across databases/folders of multiple HTPCs.
 
 ## Package
